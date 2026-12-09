@@ -1,39 +1,15 @@
 # TODO : 以下内容確認して追記する
 
-- https://www.dailymotion.com/video/xa7sjk
-- https://www.dailymotion.com/video/x1o8yrh
-- https://www.dailymotion.com/video/xajes7
-- https://www.dailymotion.com/video/x7n0gv
-- https://www.dailymotion.com/video/x6gtkc
-- https://www.dailymotion.com/video/xhbgc9
-- https://www.dailymotion.com/video/x1v9tz2
-- https://www.dailymotion.com/video/x92d7x
-
------
-
-- https://www.youtube.com/watch?v=DgXFK15NuyY
-- https://www.youtube.com/watch?v=AnL4Abie4Ps
-- https://www.youtube.com/watch?v=mujEtwWpwkE
-- https://www.youtube.com/watch?v=1_Pqd5WW7t0
-- https://www.youtube.com/watch?v=bPz4qkUsTuw
-- https://www.youtube.com/watch?v=DQ08vVN3e7U
-- https://www.youtube.com/watch?v=lJnxv5Zqv_I
-- https://www.youtube.com/watch?v=Wqesr01lR1I
-- https://www.youtube.com/watch?v=VILZHYNFHc4
-- https://www.youtube.com/watch?v=5rg5P9QU4lg
-- https://www.youtube.com/watch?v=1j3mCyVxH4I
-- https://www.youtube.com/watch?v=YKi3tO6Epd0
 - https://www.youtube.com/watch?v=B3Vn4LPvwgo
 - https://www.youtube.com/watch?v=giFLf0_2pN4
 - https://www.youtube.com/watch?v=3yENlrV-e9I
 - https://www.youtube.com/watch?v=l8fSXGP9wvQ
-- https://www.youtube.com/playlist?list=PL5D6947040D1BDAF5
 - https://www.youtube.com/watch?v=3In9JLMiltA
 - https://www.youtube.com/watch?v=sKOffQHOEZA
 - https://www.youtube.com/watch?v=9X2M5hY2_nM
 - https://www.youtube.com/watch?v=S6EFu_VXJGI
 - https://www.youtube.com/watch?v=JJ-uEHiOgpI
-- https://www.youtube.com/watch?app=desktop&v=9Guhqi0I14A
+- https://www.youtube.com/watch?v=9Guhqi0I14A
 - https://www.youtube.com/watch?v=O-DsVqr_KBY
 - https://www.youtube.com/watch?v=KoqtefqPS8Q
 - https://www.youtube.com/watch?v=asIFTLyASo0
@@ -66,6 +42,48 @@
 - https://www.youtube.com/watch?v=8hfz26MFMpQ
 - https://www.youtube.com/watch?v=Bnmbl1nxxoE
 - https://www.youtube.com/watch?v=6erzJdowIcI
+- https://www.youtube.com/watch?v=SS04XT6JyV8
+- https://www.youtube.com/watch?v=Qt--Rqh172o
+- https://www.youtube.com/watch?v=IpmneVSwCuw
+- https://www.youtube.com/watch?v=_MEs7FdjQ5k
+- https://www.youtube.com/watch?v=m5rG3HQUPSI
+- https://www.youtube.com/watch?v=Gk0srIBhFMk
+- https://www.youtube.com/watch?v=hEQKPxMQcyg
+- https://www.youtube.com/watch?v=77NKaIjwHCw
+- https://www.youtube.com/watch?v=bYkcJO_Eeoc
+- https://www.youtube.com/watch?v=Q1jCcmhcDlQ
+- https://www.youtube.com/watch?v=xzld77b-sTw
+- https://www.youtube.com/watch?v=KiAyu8DaRtw
+- https://www.youtube.com/watch?v=3vo_Gf19iK0
+- https://www.youtube.com/watch?v=ztDiQjiSGjc
+- https://www.youtube.com/watch?v=LhYLqC0m5Gk
+- https://www.youtube.com/watch?v=deVV6v6XPy0
+- https://www.youtube.com/watch?v=x7l0UAPBTUk
+- https://www.youtube.com/watch?v=8TU1thwJ7GY
+- https://www.youtube.com/watch?v=uAJSTMQ7RBU
+- https://www.youtube.com/watch?v=vJPtvGR8vWc
+- https://www.youtube.com/watch?v=HZUYs59-EC0
+- https://www.youtube.com/watch?v=RxCQpAFo6FM
+- https://www.youtube.com/watch?v=Fsn8_xys9Ds
+- https://www.youtube.com/watch?v=bhBeS3_nxJQ
+- https://www.youtube.com/watch?v=YCeXVj-Zl_Q
+- https://www.youtube.com/watch?v=jlbphImjSzA
+- https://www.youtube.com/watch?v=ObjFGBYThgc
+- https://www.youtube.com/watch?v=lUfBgmHnsrg
+- https://www.youtube.com/watch?v=SqCfBMYOmFM
+- https://www.youtube.com/watch?v=LmQ2UsabTZw
+- https://www.youtube.com/watch?v=lTVF_9LD-Ww
+- https://www.youtube.com/watch?v=FXKJPnEpToA
+- https://www.youtube.com/watch?v=_oCq9943bzU
+- https://www.youtube.com/watch?v=ssWheFrw7ks
+- https://www.dailymotion.com/video/xa7sjk
+- https://www.dailymotion.com/video/x1o8yrh
+- https://www.dailymotion.com/video/xajes7
+- https://www.dailymotion.com/video/x7n0gv
+- https://www.dailymotion.com/video/x6gtkc
+- https://www.dailymotion.com/video/xhbgc9
+- https://www.dailymotion.com/video/x1v9tz2
+- https://www.dailymotion.com/video/x92d7x
 
 -----
 
@@ -111,102 +129,57 @@
 - https://www.youtube.com/@pgrm540/videos
 - https://www.youtube.com/@ronsmoor/videos
 - https://www.youtube.com/@newageninjas/videos
-- https://www.youtube.com/@CrazyAsian
+- https://www.youtube.com/@CrazyAsian/videos
 
 -----
 
-- https://www.youtube.com/playlist?list=PLQKzxsFppVEupamW5IaP2vSxTHG2wncqz
+- https://www.youtube.com/playlist?list=PL5D6947040D1BDAF5
 - https://www.youtube.com/playlist?list=PLF64C63175E57180D
 - https://www.youtube.com/playlist?list=PL0F1A763EE8CC908B
-
------
-
-- https://www.pngclub.com/forum/printthread.php?t=53337&pp=10&page=1
-- http://www.tricking.se/links.htm
-- https://web.archive.org/web/20040612115824/http://www.no-fx.com/members.php
-- http://flippingmonk.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio
-- http://www.team-e.com.au/wtg/wtg.html
-- https://web.archive.org/web/20040502163626/http://www.streettrickz.com/forum/index.php
-- https://web.archive.org/web/20041001000000*/http://www.streettrickz.com/forum
-- https://web.archive.org/web/20050210053355/http://supertricks.tk/
-- https://web.archive.org/web/20040401000000*/http://www.flipstar.tk/
-- https://web.archive.org/web/*/http://chaselee2002.proboards37.com/*
-- https://web.archive.org/web/*/http://myweb.tiscali.co.uk/supertricks/*
-- https://web.archive.org/web/20061225165845/http://myweb.tiscali.co.uk:80/supertricks/videotest.htm
-- https://www.google.com/search?q=67.18.198.26&oq=67.18.198.26&gs_lcrp=EgZjaHJvbWUyBggAEEUYOjIGCAEQRRg5MgYIAhBFGDwyBggDEEUYPDIGCAQQRRg80gEINDc3NGowajGoAgiwAgHxBcjYZmBVOUqn&sourceid=chrome&ie=UTF-8
-- https://forums.unknownworlds.com/discussion/85931/check-out-my-new-acrobatic-stuntz
-- https://www.ustricking.com/blog/21-old-school-samplers-that-every-tricker-should-know
-- https://web.archive.org/web/*/http://80.237.153.35/videos/*
-- https://web.archive.org/web/*/http://80.237.153.35/*
-- https://web.archive.org/web/20051123010402/http://www.bilang.com/system.php?cat=videos&page=sampler
-- https://web.archive.org/web/20090221104948/http://pktk.jp/link.html
-- https://sasukepedia.fandom.com/wiki/Levi_Meeuwenberg
-
------
-
-- https://web.archive.org/web/20030505202642/http://members.chello.nl/a.garside/
-- https://web.archive.org/web/20030918051843/http://members.chello.nl/a.garside/Kjermatrickz.wmv
-- https://web.archive.org/web/20040404092840/http://members.chello.nl/a.garside/trickolutionz_teaser_vbr_high.zip
-- https://web.archive.org/web/20040130071940/http://media.yogarine.nl/movies/
-- http://media.yogarine.nl/movies/streettrickz_trickolutionz_teaser.zip
-- https://www.angelfire.com/rnb/streettrickz/nl/movies/
-- https://web.archive.org/web/20190802221332/http://www.angelfire.com/rnb/streettrickz/nl/movies/movies_trickolutionz.htm
-- https://web.archive.org/web/20190802221332/https://www.angelfire.com/rnb/streettrickz/nl/movies/movies_kjermatrickz.htm
-- http://www.streettrickz.com/media/streettrickz_trickolutionz.zip
-
------
-
-- https://www.youtube.com/watch?v=SS04XT6JyV8
+- https://www.youtube.com/playlist?list=PLQKzxsFppVEupamW5IaP2vSxTHG2wncqz
 
 -----
 
 - http://www.xtrickz.nl/
 - http://systrickz.net
 - http://66.98.222.90/~stevet/xp3/videos/videos/mkst.wmv
-- https://www.laneros.com/temas/el-capitulo-de-los-simpsons-q-nunca-vio.6704/page-2
 - http://homepage.mac.com/alan31/clips/simpson2.mov
 - http://homepage.mac.com/alan31/clips/simpson5.mov
 - http://simon.dehartog.nl/humor/movies/Time_to_move_out.mpg
 - http://www.aloraambiance.com/citispots/Geek.mov
 - http://www.streettrickz.com/movies/kjermatrickz_low.htm
 - http://www.streettrickz.com/movies/retricked_low.htm
+- http://80.237.153.35/videos/sampler/S-137-KJER2.zip
 - http://81.19.99.44/videos/humor/017_trampolinnino.mov
 - http://www.7mpictures.com/inside/movies/7midol_hi.mov
 - http://www.donpixel.com/video/?v=031126110017
-
------
-
-- https://www.youtube.com/watch?v=Qt--Rqh172o
-- https://www.youtube.com/watch?v=IpmneVSwCuw
-- https://www.youtube.com/watch?v=_MEs7FdjQ5k
-- https://www.youtube.com/watch?v=m5rG3HQUPSI
-- https://www.youtube.com/watch?v=Gk0srIBhFMk
-- https://www.youtube.com/watch?v=hEQKPxMQcyg
-- https://www.youtube.com/watch?v=77NKaIjwHCw
-- https://www.youtube.com/watch?v=bYkcJO_Eeoc
-- https://www.youtube.com/watch?v=Q1jCcmhcDlQ
-- https://www.youtube.com/watch?v=xzld77b-sTw
-- https://www.youtube.com/watch?v=KiAyu8DaRtw
-- https://www.youtube.com/watch?v=3vo_Gf19iK0
-- https://www.youtube.com/watch?v=ztDiQjiSGjc
-- https://www.youtube.com/watch?v=LhYLqC0m5Gk
-- https://www.youtube.com/watch?v=deVV6v6XPy0
-- https://www.youtube.com/watch?v=x7l0UAPBTUk
-- https://www.youtube.com/watch?v=8TU1thwJ7GY
-- https://www.youtube.com/watch?v=uAJSTMQ7RBU
-- https://www.youtube.com/watch?v=vJPtvGR8vWc
-- https://www.youtube.com/watch?v=HZUYs59-EC0
-- https://www.youtube.com/watch?v=RxCQpAFo6FM
-- https://www.youtube.com/watch?v=Fsn8_xys9Ds
-- https://www.youtube.com/watch?v=bhBeS3_nxJQ
-- https://www.youtube.com/watch?v=YCeXVj-Zl_Q
-- https://www.youtube.com/watch?v=jlbphImjSzA
-- https://www.youtube.com/watch?v=ObjFGBYThgc
-- https://www.youtube.com/watch?v=lUfBgmHnsrg
-- https://www.youtube.com/watch?v=SqCfBMYOmFM
-- https://www.youtube.com/watch?v=LmQ2UsabTZw
-- https://www.youtube.com/watch?v=lTVF_9LD-Ww
-- https://www.youtube.com/watch?v=FXKJPnEpToA
-- https://www.youtube.com/watch?v=_oCq9943bzU
-- https://www.youtube.com/watch?v=ssWheFrw7ks
-- http://80.237.153.35/videos/sampler/S-137-KJER2.zip
+- http://media.yogarine.nl/movies/streettrickz_trickolutionz_teaser.zip
+- http://www.streettrickz.com/media/streettrickz_trickolutionz.zip
+- http://flippingmonk.com/
+- http://www.team-e.com.au/wtg/wtg.html
+- http://www.tricking.se/links.htm
+- https://www.angelfire.com/rnb/streettrickz/nl/movies/
+- https://www.laneros.com/temas/el-capitulo-de-los-simpsons-q-nunca-vio.6704/page-2
+- https://www.pngclub.com/forum/printthread.php?t=53337&pp=10&page=1
+- https://sasukepedia.fandom.com/wiki/Levi_Meeuwenberg
+- https://forums.unknownworlds.com/discussion/85931/check-out-my-new-acrobatic-stuntz
+- https://www.ustricking.com/blog/21-old-school-samplers-that-every-tricker-should-know
+- https://www.google.com/search?q=67.18.198.26
+- https://web.archive.org/web/*/http://chaselee2002.proboards37.com/*
+- https://web.archive.org/web/*/http://myweb.tiscali.co.uk/supertricks/*
+- https://web.archive.org/web/*/http://80.237.153.35/videos/*
+- https://web.archive.org/web/*/http://80.237.153.35/*
+- https://web.archive.org/web/20040612115824/http://www.no-fx.com/members.php
+- https://web.archive.org/web/20040502163626/http://www.streettrickz.com/forum/index.php
+- https://web.archive.org/web/20050210053355/http://supertricks.tk/
+- https://web.archive.org/web/20061225165845/http://myweb.tiscali.co.uk:80/supertricks/videotest.htm
+- https://web.archive.org/web/20051123010402/http://www.bilang.com/system.php?cat=videos&page=sampler
+- https://web.archive.org/web/20090221104948/http://pktk.jp/link.html
+- https://web.archive.org/web/20030505202642/http://members.chello.nl/a.garside/
+- https://web.archive.org/web/20030918051843/http://members.chello.nl/a.garside/Kjermatrickz.wmv
+- https://web.archive.org/web/20040404092840/http://members.chello.nl/a.garside/trickolutionz_teaser_vbr_high.zip
+- https://web.archive.org/web/20040130071940/http://media.yogarine.nl/movies/
+- https://web.archive.org/web/20190802221332/http://www.angelfire.com/rnb/streettrickz/nl/movies/movies_trickolutionz.htm
+- https://web.archive.org/web/20190802221332/https://www.angelfire.com/rnb/streettrickz/nl/movies/movies_kjermatrickz.htm
+- https://web.archive.org/web/20041001000000*/http://www.streettrickz.com/forum
+- https://web.archive.org/web/20040401000000*/http://www.flipstar.tk/
