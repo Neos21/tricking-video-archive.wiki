@@ -1,11 +1,5 @@
 # TODO : 以下内容確認して追記する
 
-- https://www.youtube.com/watch?v=ESNX2m6BKC4
-- https://www.youtube.com/watch?v=CWvwEDuO27o
-- https://www.youtube.com/watch?v=xDh0xA6gQxU
-- https://www.youtube.com/watch?v=3iKrXjDmk6E
-- https://www.youtube.com/watch?v=8hfz26MFMpQ
-- https://www.youtube.com/watch?v=Bnmbl1nxxoE
 - https://www.youtube.com/watch?v=6erzJdowIcI
 - https://www.youtube.com/watch?v=SS04XT6JyV8
 - https://www.youtube.com/watch?v=Qt--Rqh172o
